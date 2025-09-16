@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShuroAI Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <img src="assets/logo.png" alt="ShuroAI Logo">
+      <h2>ShuroAI</h2>
+    </div>
+    <ul class="menu">
+      <li class="active">🏠 Home (Chat)</li>
+      <li>💬 Saved Chats</li>
+      <li>✅ Tasks & Reminders</li>
+      <li>📝 Notes & To-Do</li>
+      <li>📅 Calendar & Events</li>
+      <li>📰 News & Weather</li>
+      <li>📑 File Tools</li>
+      <li>🧰 AI Tools Hub</li>
+      <li>🏠 Smart Home</li>
+      <li>🎨 Customization</li>
+      <li>⚙️ Settings</li>
+    </ul>
+    <div class="sidebar-footer">
+      <p>User Profile <br><small>Free Plan</small></p>
+    </div>
+  </aside>
+
+  <!-- Chat Section -->
+  <main class="chat-container">
+    <!-- Chat Header -->
+    <header class="chat-header">
+      <div>
+        <h3>ShuroAI Assistant</h3>
+        <p>Online • Ready to help</p>
+      </div>
+    </header>
+
+    <!-- Chat Box -->
+    <div class="chat-box" id="chat-box">
+      <div class="ai-msg">
+        <p>👋 Hi! I'm <b>ShuroAI</b>, your personal assistant.<br>
+        How can I help you today? 🙂</p>
+      </div>
+    </div>
+
+    <!-- Typing Indicator -->
+    <div class="typing" id="typing">ShuroAI is typing...</div>
+
+    <!-- Input Bar -->
+    <div class="input-area">
+      <input type="text" id="user-input" placeholder="Ask ShuroAI anything...">
+      <button id="micBtn">🎤</button>
+      <button id="sendBtn">➤</button>
+    </div>
+
+    <!-- Bottom Shortcuts -->
+    <div class="shortcuts">
+      <button>📝 Notes</button>
+      <button>📅 Calendar</button>
+      <button>⏰ Reminder</button>
+      <button>🌐 Web Search</button>
+      <button>🎵 Music</button>
+    </div>
+  </main>
+</body>
+</html>
